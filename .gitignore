@@ -1,0 +1,5 @@
+# each computer's own standard and backups
+存档/
+# built programs and packages (the program is attached to the GitHub release)
+*.exe
+*.zip
